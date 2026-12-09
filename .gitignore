@@ -1,0 +1,28 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.*
+
+# Next.js
+.next/
+out/
+build/
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Debug & test artifacts
+npm-debug.log*
+coverage/
+playwright-report/
+test-results/
+
+# OS / IDE / TypeScript cache
+.DS_Store
+*.pem
+*.tsbuildinfo
+.ide_migration
+.vscode/
+!.vscode/extensions.json

@@ -1,0 +1,50 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-sans: "Inter", ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-display: "Plus Jakarta Sans", "Inter", ui-sans-serif, system-ui, sans-serif;
+
+  /* Brand Palette: Masala Terracotta & Café Espresso */
+  --color-brand-50: #fff7ed;
+  --color-brand-100: #ffedd5;
+  --color-brand-200: #fed7aa;
+  --color-brand-500: #ea580c;
+  --color-brand-600: #c2410c;
+  --color-brand-700: #9a3412;
+
+  /* Warm Alabaster Surfaces */
+  --color-cream-50: #faf7f2;
+  --color-cream-100: #f3ece1;
+  --color-cream-200: #e7dccb;
+
+  /* Rich Espresso Ink */
+  --color-ink-900: #1c1917;
+  --color-ink-800: #292524;
+  --color-ink-600: #57534e;
+  --color-ink-500: #78716c;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: var(--color-cream-50);
+    color: var(--color-ink-900);
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+    -webkit-font-smoothing: antialiased;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-display);
+    letter-spacing: -0.02em;
+  }
+}
+
+.tabular-price {
+  font-variant-numeric: tabular-nums;
+}
